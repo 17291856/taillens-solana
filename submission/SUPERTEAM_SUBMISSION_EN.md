@@ -32,3 +32,9 @@ Every single screen, embed, and exported card uses **100% live data** (zero mock
 ## How Solana is Used
 - Live Solana Mainnet JSON-RPC inspection of Mint/Freeze authorities, Token-2022 extensions, Top-10 holder concentration, and full wallet SPL + Token-2022 balances.
 - Browser Phantom wallet connection + native **Solana Actions / Blinks** (`/actions.json`, `GET/POST /api/actions/inspect`) building valid unsigned SPL Memo attestation transactions with live blockhashes.
+
+
+## Links
+- Live demo: https://taillens-solana.onrender.com
+- GitHub: https://github.com/17291856/taillens-solana
+- Demo video: (add public YouTube / Loom link here)
