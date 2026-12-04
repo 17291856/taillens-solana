@@ -3,7 +3,7 @@
 > **Built for the Superteam × CoinGecko "The Long Tail" Hackathon (Solana) — `Analytics, Data & Media` Track**  
 > **Data by CoinGecko API** (<https://www.coingecko.com/en/api>) • Live Solana Mainnet JSON-RPC • Zero Mocked Data
 
-**Live demo:** <https://taillens-solana.onrender.com> • **Source:** <https://github.com/17291856/taillens-solana>  
+**Live demo:** <https://taillens-solana.onrender.com> • **Source:** <https://github.com/17291856/taillens-solana> • **Demo video:** <https://youtu.be/vOKIjCk33Bw>  
 *(Render free tier: the first load after idle may take ~30s to wake up.)*
 
 **TailLens** solves the biggest blind spot in Solana long-tail asset reporting and media: **quote prices lie on thin DEX pools.** A token showing a $1.00 price or $2M FDV can lose 40–80% of its value on a single $10,000 market sell, mask fake wash turnover, or retain active Mint/Freeze authorities.

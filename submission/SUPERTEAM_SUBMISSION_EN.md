@@ -37,4 +37,4 @@ Every single screen, embed, and exported card uses **100% live data** (zero mock
 ## Links
 - Live demo: https://taillens-solana.onrender.com
 - GitHub: https://github.com/17291856/taillens-solana
-- Demo video: (add public YouTube / Loom link here)
+- Demo video: https://youtu.be/vOKIjCk33Bw
