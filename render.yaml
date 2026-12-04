@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: taillens-solana
+    runtime: node
+    plan: free
+    buildCommand: node -v
+    startCommand: node server.mjs
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: COINGECKO_PRO_API_KEY
+        sync: false
+      - key: COINGECKO_DEMO_API_KEY
+        sync: false
+      - key: SOLANA_RPC_URL
+        value: https://api.mainnet-beta.solana.com
+      - key: PUBLIC_BASE_URL
+        sync: false

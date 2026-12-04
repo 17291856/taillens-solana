@@ -1,0 +1,16 @@
+{
+  "name": "taillens-solana",
+  "version": "1.0.0",
+  "description": "TailLens — Solana Long-Tail Liquidity Forensics, Exit Reality & Media Dispatch Studio powered by CoinGecko API and Solana Mainnet RPC + Blinks.",
+  "type": "module",
+  "main": "server.mjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "smoke": "node scripts/live-smoke.mjs"
+  },
+  "license": "MIT"
+}
