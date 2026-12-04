@@ -16,6 +16,12 @@ TailLens transforms live **CoinGecko Onchain / GeckoTerminal** and **Solana Main
 
 ---
 
+## What Was Built During the Hackathon
+
+This is a brand-new project: the entire codebase (backend, UI, forensics engine, Solana RPC/Actions integration, tests, media cards and demo assets) was built from scratch within the hackathon window (from 1 Dec 2026). No pre-existing code was reused.
+
+---
+
 ## How CoinGecko API is Used
 
 All market data in TailLens is fetched live from CoinGecko / GeckoTerminal APIs (proxied by the Node.js backend so API keys never reach the browser):
